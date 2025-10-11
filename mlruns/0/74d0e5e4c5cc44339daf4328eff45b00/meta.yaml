@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Rick%20Varnel/Desktop/TP1_ML_5GI/tp1_dl/mlruns/0/74d0e5e4c5cc44339daf4328eff45b00/artifacts
+end_time: 1760038003208
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 74d0e5e4c5cc44339daf4328eff45b00
+run_name: Bias_Variance_Analysis
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760037966799
+status: 3
+tags: []
+user_id: Rick Varnel
