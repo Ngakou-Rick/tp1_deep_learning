@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Rick%20Varnel/Desktop/TP1_ML_5GI/tp1_dl/mlruns/0/2b7c749e17354182835b1bde60513458/artifacts
+end_time: 1760412609571
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 2b7c749e17354182835b1bde60513458
+run_name: Optimizer_Comparison_RMSprop
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760412578514
+status: 3
+tags: []
+user_id: Rick Varnel

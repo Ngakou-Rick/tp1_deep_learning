@@ -1,0 +1,20 @@
+artifact_path: file:///C:/Users/Rick%20Varnel/Desktop/TP1_ML_5GI/tp1_dl/mlruns/0/models/m-f78c11aefb414427824a4cfe6a631ff8/artifacts
+flavors:
+  keras:
+    data: data
+    keras_backend: tensorflow
+    keras_version: 3.11.3
+    save_exported_model: false
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.keras
+    python_version: 3.11.4
+mlflow_version: 3.4.0
+model_id: m-f78c11aefb414427824a4cfe6a631ff8
+model_size_bytes: 3277953
+model_uuid: m-f78c11aefb414427824a4cfe6a631ff8
+prompts: null
+run_id: af6d1eb4c54143e6ac1fa313787dabe9
+utc_time_created: '2025-10-14 03:29:29.624989'

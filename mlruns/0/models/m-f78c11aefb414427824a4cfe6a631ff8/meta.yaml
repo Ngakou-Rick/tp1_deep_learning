@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Rick%20Varnel/Desktop/TP1_ML_5GI/tp1_dl/mlruns/0/models/m-f78c11aefb414427824a4cfe6a631ff8/artifacts
+creation_timestamp: 1760412569576
+experiment_id: '0'
+last_updated_timestamp: 1760412578483
+model_id: m-f78c11aefb414427824a4cfe6a631ff8
+model_type: null
+name: mnist-model-ex3-SGD_with_momentum
+source_run_id: af6d1eb4c54143e6ac1fa313787dabe9
+status: 2
+status_message: null

@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Rick%20Varnel/Desktop/TP1_ML_5GI/tp1_dl/mlruns/0/models/m-38031b90180b424788bf7ffde9245ef0/artifacts
+creation_timestamp: 1760412839296
+experiment_id: '0'
+last_updated_timestamp: 1760412850136
+model_id: m-38031b90180b424788bf7ffde9245ef0
+model_type: null
+name: mnist-model-ex4-batchnorm
+source_run_id: 6d1e5a8ed4794683b9095f39ba41c142
+status: 2
+status_message: null
