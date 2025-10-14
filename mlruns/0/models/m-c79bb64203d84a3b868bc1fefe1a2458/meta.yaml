@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Rick%20Varnel/Desktop/TP1_ML_5GI/tp1_dl/mlruns/0/models/m-c79bb64203d84a3b868bc1fefe1a2458/artifacts
+creation_timestamp: 1760410559769
+experiment_id: '0'
+last_updated_timestamp: 1760410570707
+model_id: m-c79bb64203d84a3b868bc1fefe1a2458
+model_type: null
+name: mnist-model-ex2-reg
+source_run_id: 1d6197ae15324b8dbbe00521923174c5
+status: 2
+status_message: null
