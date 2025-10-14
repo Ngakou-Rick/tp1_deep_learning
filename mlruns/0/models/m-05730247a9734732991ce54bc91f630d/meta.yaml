@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Rick%20Varnel/Desktop/TP1_ML_5GI/tp1_dl/mlruns/0/models/m-05730247a9734732991ce54bc91f630d/artifacts
+creation_timestamp: 1760411976735
+experiment_id: '0'
+last_updated_timestamp: 1760411987498
+model_id: m-05730247a9734732991ce54bc91f630d
+model_type: null
+name: mnist-model-ex3-Adam
+source_run_id: 7b6b9c4c79214a70bc35254c95a9228e
+status: 2
+status_message: null

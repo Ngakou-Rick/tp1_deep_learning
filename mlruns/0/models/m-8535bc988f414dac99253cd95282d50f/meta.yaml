@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Rick%20Varnel/Desktop/TP1_ML_5GI/tp1_dl/mlruns/0/models/m-8535bc988f414dac99253cd95282d50f/artifacts
+creation_timestamp: 1760412033506
+experiment_id: '0'
+last_updated_timestamp: 1760412042145
+model_id: m-8535bc988f414dac99253cd95282d50f
+model_type: null
+name: mnist-model-ex3-RMSprop
+source_run_id: 85e1d9f8e31c4e61b3054aa6b0fa4bf9
+status: 2
+status_message: null

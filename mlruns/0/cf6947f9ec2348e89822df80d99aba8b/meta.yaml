@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Rick%20Varnel/Desktop/TP1_ML_5GI/tp1_dl/mlruns/0/cf6947f9ec2348e89822df80d99aba8b/artifacts
+end_time: 1760412014207
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: cf6947f9ec2348e89822df80d99aba8b
+run_name: Optimizer_Comparison_SGD_with_momentum
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760411987537
+status: 3
+tags: []
+user_id: Rick Varnel
