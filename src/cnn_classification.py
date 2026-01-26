@@ -85,21 +85,28 @@ print(f"Test Accuracy: {accuracy * 100:.2f}%")
 # allowing gradients to flow more easily through the skip connection. This enables the training of much deeper models.
 
 def residual_block(x, filters, kernel_size=(3, 3), stride=1):
+    shortcut = x  # sauvegarde du skip connection
+
     # Main path
-    y = keras.layers.Conv2D(filters, kernel_size, strides=stride,
-                           padding='same', activation='relu')(x)
-    y = keras.layers.Conv2D(filters, kernel_size, padding='same')(y)
+    y = keras.layers.Conv2D(filters, kernel_size,
+                            strides=stride,
+                            padding='same',
+                            activation='relu')(x)
+    y = keras.layers.Conv2D(filters, kernel_size,
+                            padding='same')(y)
 
-    # Skip Connection path
-    # The skip connection must reduce dimensions if stride > 1
-    if stride > 1:
-        x = keras.layers.Conv2D(filters, (1, 1), strides=stride)(x)
+    # Projection du skip connection si nécessaire
+    if stride != 1 or x.shape[-1] != filters:
+        shortcut = keras.layers.Conv2D(filters, (1, 1),
+                                       strides=stride,
+                                       padding='same')(shortcut)
 
-    # TODO: Complete the addition of the skip path with the main path
-    z = keras.layers.Add()([x, y])
-    
+    # Addition
+    z = keras.layers.Add()([shortcut, y])
     z = keras.layers.Activation('relu')(z)
+
     return z
+
 
 # TODO: Build a small architecture using 3 consecutive residual blocks
 def build_resnet(input_shape, num_classes):
