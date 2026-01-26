@@ -1,16 +1,73 @@
-# Ignore les environnements virtuels
-env/
-venv/
-.venv/
+# Fichier: .gitignore
 
-# Ignore les fichiers temporaires Python
+# --- Environnements Virtuels ---
+# Ne jamais versionner les environnements virtuels. Ils sont spécifiques à la machine.
+# Recréez-les à partir de requirements.txt.
+venv/
+env/
+.venv/
+.env/
+
+# --- Cache et Fichiers Compilés Python ---
+# Fichiers générés par l'interpréteur Python.
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 
-# Ignore les gros fichiers binaires
-*.dll
-*.so
-*.dylib
-*.exe
+# --- Fichiers de Configuration d'IDE et d'Éditeurs ---
+# Pour éviter les conflits de configuration entre collaborateurs.
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Artefacts de MLflow ---
+# Le dossier mlruns est généré localement pour le suivi des expériences.
+# Il peut devenir très volumineux et ne doit pas être versionné.
+mlruns/
+
+# --- Données ---
+# Décommentez la ligne ci-dessous si votre dossier de données est volumineux.
+# Il est préférable de ne pas versionner les grands ensembles de données.
+# data/
+
+# --- Modèles Sauvegardés ---
+# Les modèles entraînés sont des artefacts, pas du code source.
+# Ils doivent être stockés via MLflow ou un autre service de stockage.
+*.h5
+*.keras
+*.pb
+saved_model/
+checkpoints/
+
+# --- Fichiers Spécifiques au Système d'Exploitation ---
+# Fichiers de métadonnées inutiles générés par les OS.
+.DS_Store
+Thumbs.db
+
+# --- Artefacts de Notebooks Jupyter ---
+# Points de contrôle générés par Jupyter.
+.ipynb_checkpoints/
+
+# --- Fichiers de Tests et de Couverture de Code ---
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Fichiers de Build et de Distribution Python ---
+build/
+dist/
+*.egg-info/
+
+# --- Fichiers de Logs ---
+# Ne versionnez pas les fichiers de log.
+*.log```
+
+### **Pourquoi ignorer ces fichiers ?**
+
+*   **`venv/`**: Votre environnement virtuel contient des centaines de fichiers spécifiques à votre système d'exploitation. Chaque développeur doit créer le sien en utilisant `requirements.txt`.
+*   **`__pycache__/`**: Ce sont des fichiers de bytecode que Python génère pour accélérer l'exécution. Ils sont créés automatiquement et ne sont pas nécessaires dans le dépôt.
+*   **`mlruns/`**: C'est la base de données locale de MLflow. La versionner mènerait rapidement à des conflits et à un dépôt très lourd. Le but est de partager le *code* qui produit les résultats, pas les résultats eux-mêmes dans Git.
+*   **`*.h5`, `*.keras`**: Ce sont les modèles entraînés. Ce sont de gros fichiers binaires. Ils doivent être gérés comme des "artefacts" via MLflow (qui les stocke dans le dossier `mlruns` ou sur un serveur distant) et non comme du code source.
+*   **`data/`**: Souvent, les ensembles de données sont trop volumineux pour être stockés dans Git. La bonne pratique est de stocker les données ailleurs (ex: S3, GCS) et de fournir un script ou des instructions pour les télécharger. J'ai laissé cette ligne commentée au cas où vos données seraient très petites et que vous souhaiteriez les inclure.
